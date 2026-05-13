@@ -1,16 +1,76 @@
-# React + Vite
+Clinic 360 – Doctor Appointment Management System (Frontend)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The frontend of Clinic 360 is developed using React.js and modern web technologies to provide a responsive, interactive, and user-friendly healthcare management interface. It allows patients, doctors, and administrators to access healthcare services digitally through a clean and organized web application.
 
-Currently, two official plugins are available:
+Features
+Responsive User Interface
+Patient Registration & Login
+Doctor Dashboard
+Patient Dashboard
+Appointment Booking System
+Appointment History
+Admin Panel
+Protected Routes
+Dynamic React Components
+API Integration with Backend
+Modern Healthcare UI Design
+Technologies Used
+Frontend
+React.js
+HTML5
+CSS3
+JavaScript
+Styling
+Bootstrap / Tailwind CSS
+API Communication
+Axios
+Routing
+React Router DOM
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Main Pages
+Authentication Pages
+Login Page
+Register Page
+Patient Pages
+Patient Dashboard
+Appointment Booking
+Appointment History
+Doctor Pages
+Doctor Dashboard
+Patient Details
+Prescription Management
+Admin Pages
+Admin Dashboard
+Doctor Management
+User Management
+Frontend Functionalities
+Responsive Navigation Bar
+Form Validation
+Dynamic Routing
+Appointment Scheduling UI
+Dashboard Cards & Tables
+API Data Fetching
+Error Handling & Notifications
+UI Highlights
+Modern Healthcare Theme
+Responsive Layout
+Mobile-Friendly Design
+Organized Dashboard Interface
+Interactive User Experience
+API Integration
 
-## React Compiler
+The frontend communicates with the backend using REST APIs through Axios.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The frontend was tested for:
+Responsive Design
+Login & Registration
+Appointment Booking
+Navigation & Routing
+API Communication
+Dashboard Functionality
+Future Improvements
+Dark Mode UI
+AI Healthcare Assistant
+Video Consultation Interface
+Real-Time Notifications
+Mobile Application Integration
